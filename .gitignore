@@ -1,0 +1,8 @@
+out/
+data/*.db
+data/*.db-journal
+*.class
+.idea/
+*.iml
+reports/
+.DS_Store
